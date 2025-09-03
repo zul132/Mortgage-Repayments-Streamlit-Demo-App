@@ -10,3 +10,5 @@ st.write(f"Your favourite movie is: {x}")
 
 st.write("## This is a H2 title")
 
+st.link_button("Profile", url="/profile")
+st.link_button("Dashboard", url="/dashboard")
